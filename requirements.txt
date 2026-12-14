@@ -1,3 +1,8 @@
+# Motor de química computacional, lectura de SMILES y descriptores moleculares
 rdkit
+
+# Cliente oficial para consultar bioactividad y dianas en la API de ChEMBL
 chembl_webresource_client
+
+# Manipulación, limpieza y tabulación de datos experimentales
 pandas
