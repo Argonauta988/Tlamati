@@ -1,0 +1,3 @@
+rdkit
+chembl_webresource_client
+pandas
