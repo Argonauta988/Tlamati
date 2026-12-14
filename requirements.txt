@@ -6,3 +6,6 @@ chembl_webresource_client
 
 # Manipulación, limpieza y tabulación de datos experimentales
 pandas
+
+# Cálculo numérico y operaciones logarítmicas (pIC50 y LipE)
+numpy
